@@ -29,16 +29,16 @@
   <text x="28" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#a1a1aa">Self-hosted AI coding agent and proxy gateway supervisor for Termux/Android</text>
   <text x="28" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#a1a1aa">with automatic session re-minting, WARP egress rotation, and watchdog recovery.</text>
 
-  <text x="28" y="139" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#71717a">commit 4fe7293 · &quot;docs: add VirusTotal scan reports and SHA-2...&quot; (Nov 18, 2026)</text>
+  <text x="28" y="139" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#71717a">commit 6edc598 · &quot;fix(installer): keep v1.5.2 engine, preserv...&quot; (Dec 12, 2026)</text>
 
-  <rect x="28" y="152" width="94" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1"/>
-  <text x="75.0" y="169" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#d4d4d8">JavaScript</text>
-  <rect x="130" y="152" width="80" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1"/>
-  <text x="170.0" y="169" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#d4d4d8">★ 1 star</text>
-  <rect x="218" y="152" width="87" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1"/>
-  <text x="261.5" y="169" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#d4d4d8">⑂ 0 forks</text>
-  <rect x="313" y="152" width="94" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1"/>
-  <text x="360.0" y="169" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#d4d4d8">• 0 issues</text>
+  <rect x="28" y="152" width="62" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+  <text x="59.0" y="169" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#d4d4d8">Shell</text>
+  <rect x="98" y="152" width="80" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+  <text x="138.0" y="169" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#d4d4d8">★ 1 star</text>
+  <rect x="186" y="152" width="87" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+  <text x="229.5" y="169" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#d4d4d8">⑂ 0 forks</text>
+  <rect x="281" y="152" width="94" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+  <text x="328.0" y="169" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#d4d4d8">• 0 issues</text>
 
-  <text x="732" y="169" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#52525b">synced 2026-12-12 02:08 UTC</text>
+  <text x="732" y="169" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#52525b">synced 2026-12-12 17:43 UTC</text>
 </svg>
